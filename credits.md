@@ -14,6 +14,7 @@ permalink: "/credits/"
   <div class="credit"><span class="name">Amalyn Kaikko</span><span class="role">Credits Inventor · Bonden’s Best Classwork Helper</span></div>
   <div class="credit"><span class="name">Namira Sharif</span><span class="role">Timeline Creator</span></div>
   <div class="credit"><span class="name">Hamza Omar</span><span class="role">Humor Expert</span></div>
+  <div class="credit"><span class="name">Zhengji Li</span><span class="role">"the website guy"</span></div>
 </div>
 
 <div class="epilogue wrap">
