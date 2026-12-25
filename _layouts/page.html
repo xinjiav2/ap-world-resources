@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<div class="page-hero">
+  <div class="page-wrap">
+    <div class="kicker">{{ page.kicker }}</div>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="sub">{{ page.intro }}</p>
+    {% if page.exam %}{% include exams.html %}{% endif %}
+  </div>
+</div>
+<div class="page-wrap page-body">
+  {{ content }}
+</div>

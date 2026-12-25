@@ -1,0 +1,49 @@
+title: AP World Resources
+description: "A curated collection of AP World History study resources: note guides, maps, exam strategies, key terms, and the most important dates."
+baseurl: '' # Set to '/<repo-name>' when hosting at user.github.io/<repo-name>.
+markdown: kramdown
+exclude: [_site, .bundle, .git, .gitignore, .jekyll-cache, .openclaw, vendor, Gemfile, Gemfile.lock, README.md]
+
+exam_formats: [MC, LEQ, DBQ, SAQ]
+navigation:
+  - { id: home, label: Home, path: / }
+  - id: course
+    label: Course
+    path: /course/
+    summary: Find the syllabus, class calendar, Canvas information and example notes.
+  - id: notes
+    label: Notes
+    path: /notes/
+    summary: Browse note guides, activities, textbook access and note-taking advice.
+  - id: maps
+    label: Maps
+    path: /maps/
+    summary: Use the class map for the summer assignment or review individual units.
+  - id: units
+    label: Units
+    path: /units/
+    summary: Match chapters to units and plan your reading by section.
+  - id: exams
+    label: Exams
+    path: /exams/
+    summary: Compare the four formats and explore examples for each one.
+  - id: assignments
+    label: Assignments
+    path: /assignments/
+    summary: Find Canvas assignments, PEDITs and review charts.
+  - id: key-terms
+    label: Key Terms
+    path: /key-terms/
+    summary: Search chapters 1–12 and review Industrial Revolution technology.
+  - id: timeline
+    label: Timeline
+    path: /timeline/
+    summary: Trace key events across five periods and practice with flashcards.
+  - id: vocab
+    label: Vocab
+    path: /vocab/
+    summary: Look up definitions for vocabulary used throughout the course.
+  - id: credits
+    label: Credits
+    path: /credits/
+    summary: Meet the contributors behind the class resource document.

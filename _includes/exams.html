@@ -1,0 +1,6 @@
+<nav class="subnav" aria-label="Exam guides">
+  {% if page.exam %}<a class="back" href="{{ site.baseurl }}/exams/">← All exams</a>{% endif %}
+  {% for format in site.exam_formats %}
+    <a href="{{ site.baseurl }}/exams/{{ format | downcase }}/"{% if page.exam == format %} aria-current="page"{% endif %}>{{ format }}</a>
+  {% endfor %}
+</nav>
