@@ -1,6 +1,6 @@
 title: AP World Resources
 description: "A curated collection of AP World History study resources: note guides, maps, exam strategies, key terms, and the most important dates."
-baseurl: '' # Set to '/<repo-name>' when hosting at user.github.io/<repo-name>.
+baseurl: '/ap-world-resources'
 markdown: kramdown
 exclude: [_site, .bundle, .git, .gitignore, .jekyll-cache, .openclaw, vendor, Gemfile, Gemfile.lock, README.md]
 
