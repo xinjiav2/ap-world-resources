@@ -7,6 +7,13 @@ nav: "timeline"
 url: "/timeline/"
 permalink: "/timeline/"
 ---
+<div class="grid c3">
+  <div class="card">
+    <h3>Namira’s Timeline</h3>
+    <p>The full timeline spreadsheet that these dates distill from.</p>
+    <a class="go" href="https://docs.google.com/spreadsheets/d/1OZDY6DdmYs9fVcefkX7xNNdO7SJE0PRJZ603vxzIvjk/edit?gid=0#gid=0" target="_blank" rel="noopener">Open in Sheets</a>
+  </div>
+</div>
 <div class="periods" id="periods">
   <div class="period">
     <h3>Period 1 &amp; 2</h3>
